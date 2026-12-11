@@ -1,0 +1,15 @@
+[project]
+name = "skill-semantic-equivalence-weaver"
+version = "0.1.0"
+description = "Standardize fragmented skill taxonomies into a canonical graph."
+dependencies = [
+    "fastapi>=0.109.0",
+    "pydantic>=2.5.0",
+    "uvicorn>=0.27.0",
+    "numpy>=1.26.0",
+    "networkx>=3.2.0"
+]
+
+[build-system]
+requires = ["setuptools>=68.0.0"]
+build-backend = "setuptools.build_meta"
